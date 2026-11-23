@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gate of Civilizations — Game Vision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+
+<nav class="screen-nav">
+  <div class="logo">Techno <span>Kids</span></div>
+  <div class="subtitle">Game Vision</div>
+  <a href="#overview">Overview</a>
+  <a href="#characters">Characters</a>
+  <a href="#story">Story</a>
+  <a href="#levels">Level Plan</a>
+  <a href="#decisions">Decisions</a>
+  <div class="nav-divider"></div>
+  <a href="#mechanics">Mechanics Menu</a>
+  <a href="#questions">Open Questions</a>
+  <a href="#code">Code Patterns</a>
+  <a href="#schedule">Schedule</a>
+  <a href="#risks">Risks</a>
+</nav>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="brand">Afro-Asian Tech Forum · Game Development · 2027</div>
+  <h1>Gate of<br>Civilizations</h1>
+  <div class="subtitle">Working title — the team chooses the final name · Game Vision</div>
+  <div class="cover-bar"></div>
+  <div class="cover-meta">
+    <strong>Techno Kids, Techno Future</strong><br>
+    November 2026 — February 2027<br>
+    3 students (max age 14) · Python + Pygame Zero
+  </div>
+</div>
+
+<!-- TOC -->
+<div class="toc">
+  <h2>Table of Contents</h2>
+  <ul class="toc-list">
+    <li class="toc-group-label">The Game</li>
+    <li><span class="toc-num">1</span><span class="toc-title">Overview | نظرة عامة</span></li>
+    <li><span class="toc-num">2</span><span class="toc-title">Characters | الشخصيات</span></li>
+    <li><span class="toc-num">3</span><span class="toc-title">Story | القصة</span></li>
+    <li><span class="toc-num">4</span><span class="toc-title">Level Plan | خطة المراحل</span></li>
+    <li><span class="toc-num">5</span><span class="toc-title">Decisions So Far | القرارات</span></li>
+    <li class="toc-group-label">For the Team</li>
+    <li><span class="toc-num">6</span><span class="toc-title">Mechanics Menu | قائمة آليات اللعب</span></li>
+    <li><span class="toc-num">7</span><span class="toc-title">Open Questions | أسئلة مفتوحة</span></li>
+    <li><span class="toc-num">8</span><span class="toc-title">Code Patterns | أنماط الكود</span></li>
+    <li><span class="toc-num">9</span><span class="toc-title">Schedule | الجدول الزمني</span></li>
+    <li><span class="toc-num">10</span><span class="toc-title">Risks | المخاطر</span></li>
+  </ul>
+</div>
+
+<!-- 1. OVERVIEW -->
+<div class="section-break"></div>
+<section id="overview" class="section">
+  <div class="section-label">Section 1</div>
+  <h2>Overview | نظرة عامة</h2>
+  <p>A 2D side-scrolling adventure about three Egyptian friends who travel through time to Ancient Rome, Greece and China, and discover that their fate was written thousands of years ago.</p>
+  <div class="arabic-block">لعبة مغامرات ثنائية الأبعاد عن ثلاثة أصدقاء مصريين ينتقلون عبر الزمن إلى روما واليونان والصين القديمة، ليكتشفوا أن مصيرهم مكتوب منذ آلاف السنين.</div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="stat-num">6</div><div class="stat-label">Levels</div></div>
+    <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Heroes</div></div>
+    <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Secrets</div></div>
+    <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Endings</div></div>
+    <div class="stat-card"><div class="stat-num">18</div><div class="stat-label">Sessions</div></div>
+  </div>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <tbody>
+        <tr><td style="width:140px"><strong>Genre</strong></td><td>Adventure · Mystery · Historical fantasy · Time travel</td></tr>
+        <tr><td><strong>Gameplay</strong></td><td>2D side-scrolling, one short level per place</td></tr>
+        <tr><td><strong>Platform</strong></td><td>PC (Python + Pygame Zero, 1280×720)</td></tr>
+        <tr><td><strong>Play time</strong></td><td>About 20–30 minutes</td></tr>
+        <tr><td><strong>Tone</strong></td><td>Comedy, drama, mystery and adventure</td></tr>
+        <tr><td><strong>Language</strong></td><td>English in the game for now; Arabic version decided later</td></tr>
+        <tr><td><strong>Built by</strong></td><td>3 students (max age 14); AI explains and helps fix bugs</td></tr>
+        <tr><td><strong>Starting code</strong></td><td>The Ibn Battuta game, used as a template</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout"><strong>The big idea:</strong> the game is not really about time travel. It is about friendship, trust, responsibility, sacrifice, and how dangerous it is to change history.</div>
+  <div class="arabic-block">الفكرة: يزور أحمد وأسامة ومحمد المتحف المصري، فيجدون قطعة أثرية دائرية تحمل ثلاثة رموز: النسر الروماني، والبومة اليونانية، والتنين الصيني. حين يلمسونها تنكسر إلى ثلاث قطع وتفتح ثلاث بوابات زمنية، فيذهب كل صديق إلى حضارة مختلفة.</div>
+</section>
+
+<!-- 2. CHARACTERS -->
+<div class="section-break"></div>
+<section id="characters" class="section">
+  <div class="section-label">Section 2</div>
+  <h2>Characters | الشخصيات</h2>
+
+  <h3>The Three Friends | الأصدقاء الثلاثة</h3>
+  <p>Each friend is a different kind of person, and grows toward the trait he is missing at the start.</p>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr><th>Hero</th><th>Era</th><th>At the start</th><th>At the end</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Ahmed</strong> · أحمد</td><td>Ancient Rome</td><td>Brave, reckless, funny — acts before he thinks</td><td>Responsible; learns patience and sacrifice</td></tr>
+        <tr><td><strong>Osama</strong> · أسامة</td><td>Ancient Greece</td><td>Smart, analytical, doubtful — trusts no stranger</td><td>Learns logic alone is not enough; trust matters</td></tr>
+        <tr><td><strong>Mohamed</strong> · محمد</td><td>Ancient China</td><td>Calm, observant, patient — avoids conflict</td><td>A decisive leader in a crisis</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Supporting Characters | الشخصيات المساندة</h3>
+  <div class="table-wrap">
+    <table class="data-table compact">
+      <thead><tr><th>Character</th><th>Place</th><th>Role</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Marcus</strong> · ماركوس</td><td>Rome</td><td>Roman boy who helps Ahmed and asks him to find his missing father</td><td><span class="badge badge-muted">Team decides</span></td></tr>
+        <tr><td><strong>Elena</strong> · إيلينا</td><td>Greece</td><td>Young scholar who helps Osama read the temple inscriptions</td><td><span class="badge badge-muted">Team decides</span></td></tr>
+        <tr><td><strong>Li</strong> · لي</td><td>China</td><td>Former imperial advisor who knows more than he admits</td><td><span class="badge badge-muted">Team decides</span></td></tr>
+        <tr><td><strong>Nefret</strong> · نفرت</td><td>Ancient Egypt</td><td>Mysterious sorceress, former guardian of the time gate</td><td><span class="badge badge-muted">Team decides</span></td></tr>
+        <tr><td><strong>Darius</strong> · داريوس</td><td>Unknown</td><td>Mysterious guard who seems hostile, linked to the first guardians</td><td><span class="badge badge-muted">Team decides</span></td></tr>
+        <tr><td><strong>Amun</strong> · آمون</td><td>Inside the gate</td><td>Ancient guardian believed to be trapped inside the gate</td><td><span class="badge badge-accent">Needed for endings</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="arabic-block">الشخصيات المساندة لم تُحسم بعد، وسيقرر الفريق من يبقى منها. آمون مطلوب لأن النهايتين تعتمدان على تحريره أو بقائه مسجونًا.</div>
+</section>
+
+<!-- 3. STORY -->
+<div class="section-break"></div>
+<section id="story" class="section">
+  <div class="section-label">Section 3</div>
+  <h2>Story | القصة</h2>
+  <div class="callout">This is the first draft of the story. The team will change it in the design sessions — see <a href="#questions">Open Questions</a>.</div>
+
+  <h3>Act 1 — The Day History Changed | اليوم الذي تغيّر فيه التاريخ</h3>
+  <p>In the Egyptian Museum, the friends find a secret room with the artifact. Ahmed touches it even though Osama warns him. It breaks, three gates open, and a woman's voice whispers: <em>"At last… you have arrived."</em></p>
+  <div class="arabic-block">في المتحف المصري يجد الأصدقاء غرفة سرية بها القطعة الأثرية. يلمسها أحمد رغم تحذير أسامة، فتنكسر وتظهر ثلاث بوابات، ويهمس صوت امرأة: «أخيرًا… لقد وصلتم».</div>
+
+  <h3>Act 2 — Three Friends, Three Ages | ثلاثة أصدقاء في ثلاثة عصور</h3>
+  <ul>
+    <li><strong>Ahmed in Rome:</strong> guards chase him because of his strange clothes. He meets Marcus, whose father worked in a temple linked to the artifact.</li>
+    <li><strong>Osama in Greece:</strong> he is accused of stealing a piece that vanished before he arrived. Elena sees that the symbol on his phone matches a temple carving, and they find a secret room together.</li>
+    <li><strong>Mohamed in China:</strong> Li tells him the emperor owns a piece that shows the future, and will destroy cities to change it. Mohamed must enter the palace and take it back.</li>
+  </ul>
+  <div class="arabic-block">يظهر رمز واحد في الحضارات الثلاث، وبداخله أسماء «أحمد – أسامة – محمد» مكتوبة بالهيروغليفية قبل ولادتهم بآلاف السنين. ويكتشفون منظمة قديمة اسمها «حراس البوابة» اختفت في «ليلة الساعات الثلاث».</div>
+
+  <h3>Act 3 — Nefret and the Truth | نفرت والحقيقة</h3>
+  <p>Nefret appears to each friend in a different way, then meets all three in a hidden Egyptian city. She says she was one of four guardians and that she locked her brother Amun inside the gate. Then the civilizations start to merge, and a voice from inside the gate says: <em>"Don't trust Nefret… I know you."</em></p>
+  <div class="arabic-block">تقول نفرت: «أنتم لا تبحثون عن طريق العودة، بل عن سبب وجودكم». ثم تبدأ الحضارات في الاندماج: مبانٍ رومانية في الصحراء، ومعابد يونانية بجوار الآثار المصرية.</div>
+
+  <h3>The Ending | النهاية</h3>
+  <p>Osama finds a third way: share the artifact's power between the three keys. The gate closes and the friends return to the museum — only five minutes have passed. The artifact is back, but with a fourth symbol shaped like an eye. A child's voice on the phone says: <em>"You came back… but the fourth guardian did not."</em></p>
+  <div class="arabic-block">مرّت خمس دقائق فقط، والقطعة عادت إلى مكانها وعليها رمز رابع يشبه العين. يتبع… الجزء الثاني: الحارس الرابع.</div>
+</section>
+
+<!-- 4. LEVEL PLAN -->
+<div class="section-break"></div>
+<section id="levels" class="section">
+  <div class="section-label">Section 4</div>
+  <h2>Level Plan | خطة المراحل</h2>
+  <p>Six short levels in a fixed order. A map-style progress screen shows which levels are open (its design is still open).</p>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr><th>#</th><th>Level</th><th>Hero</th><th>Goal</th><th>Gameplay</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Egyptian Museum</strong></td><td><em>Team decides</em></td><td>Find the artifact</td><td>Tutorial room, then one slow guard near the secret door</td></tr>
+        <tr><td>2</td><td><strong>Rome</strong></td><td>Ahmed</td><td>Escape the guards, meet Marcus</td><td><em>Team picks from the menu</em></td></tr>
+        <tr><td>3</td><td><strong>Greece</strong></td><td>Osama</td><td>Prove he is innocent, find the inscription</td><td><em>Team picks from the menu</em></td></tr>
+        <tr><td>4</td><td><strong>China</strong></td><td>Mohamed</td><td>Enter the palace, take back the piece</td><td><em>Team picks from the menu</em></td></tr>
+        <tr><td>5</td><td><strong>Hidden Egyptian City</strong></td><td><em>Team decides</em></td><td>Meet Nefret</td><td><em>Team picks from the menu</em></td></tr>
+        <tr><td>6</td><td><strong>Heart of the Gate</strong></td><td><em>Team decides</em></td><td>The final choice</td><td><em>Team picks from the menu</em></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Secrets & Endings | الأسرار والنهايات</h3>
+  <p>Levels 2, 3 and 4 each hide <strong>one secret item</strong>. A supporting character gives a hint about where it is.</p>
+  <div class="table-wrap">
+    <table class="data-table compact">
+      <thead><tr><th>Secrets found</th><th>Ending</th></tr></thead>
+      <tbody>
+        <tr><td>All 3</td><td><span class="badge badge-success">Good</span> Osama's plan works — the gate closes and <strong>Amun is freed</strong></td></tr>
+        <tr><td>0, 1 or 2</td><td><span class="badge badge-muted">Normal</span> The gate closes, but <strong>Amun stays trapped</strong> and the eye symbol glows</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="arabic-block">كل مرحلة من مراحل الحضارات الثلاث تخفي سرًا واحدًا، وتعطي شخصية مساندة تلميحًا لمكانه. من يجد الأسرار الثلاثة يحصل على النهاية الجيدة ويتحرر آمون، وإلا تنغلق البوابة ويبقى آمون مسجونًا.</div>
+</section>
+
+<!-- 5. DECISIONS -->
+<div class="section-break"></div>
+<section id="decisions" class="section">
+  <div class="section-label">Section 5</div>
+  <h2>Decisions So Far | القرارات حتى الآن</h2>
+  <div class="table-wrap">
+    <table class="data-table compact">
+      <thead><tr><th>Topic</th><th>Decision</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Size</strong></td><td>6 short levels instead of 11 stages</td><td>Small enough for 3 students to finish</td></tr>
+        <tr><td><strong>Order</strong></td><td>Fixed story order</td><td>The plot has twists that need an order</td></tr>
+        <tr><td><strong>Heroes</strong></td><td>Each friend plays in his own era</td><td>Follows the story; only 3 character sprites</td></tr>
+        <tr><td><strong>Choices</strong></td><td>Hidden secrets decide the ending</td><td>Simplest code: one True/False per level</td></tr>
+        <tr><td><strong>Failing</strong></td><td>Caught or fell → "Try again" → level restarts</td><td>One line of code: <code class="inline">reset()</code></td></tr>
+        <tr><td><strong>Story</strong></td><td>2–3 comic panels before each level</td><td>Pictures tell the story; SPACE for the next</td></tr>
+        <tr><td><strong>Language</strong></td><td>English in the game for now</td><td>Pygame Zero cannot join Arabic letters</td></tr>
+        <tr><td><strong>Phones</strong></td><td>Story only, not used in gameplay</td><td>Keeps the mechanics simple</td></tr>
+        <tr><td><strong>Controls</strong></td><td>Arrows to move · SPACE/UP to jump · SPACE to continue</td><td>Same as Ibn Battuta</td></tr>
+        <tr><td><strong>Art</strong></td><td>AI-generated</td><td>Fast and consistent; students write the prompts</td></tr>
+        <tr><td><strong>Code</strong></td><td>Students write it; AI explains and fixes</td><td>They learn the most</td></tr>
+        <tr><td><strong>Sharing</strong></td><td>One Git repo; each student owns his level file</td><td>No one overwrites anyone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="arabic-block">هذه القرارات اتُّخذت قبل بدء الجلسات مع الطلاب. يمكن للفريق مناقشة أي منها، لكن تغيير أحدها قد يؤثر على الجدول الزمني.</div>
+</section>
+
+<!-- 6. MECHANICS MENU -->
+<div class="section-break"></div>
+<section id="mechanics" class="section">
+  <div class="section-label">Section 6</div>
+  <h2>Mechanics Menu | قائمة آليات اللعب</h2>
+  <p>Simple game ideas, easiest first. Each level picks one, and can add one small twist.</p>
+  <div class="arabic-block">أفكار لعب بسيطة مرتبة من الأسهل للأصعب. كل مرحلة تختار فكرة واحدة، ويمكن إضافة لمسة صغيرة عليها.</div>
+  <div class="table-wrap">
+    <table class="data-table compact">
+      <thead><tr><th>#</th><th>Mechanic</th><th>The main code idea</th><th>In Ibn Battuta?</th><th>Level</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Click to find</strong></td><td><code class="inline">collidepoint(pos)</code> on a mouse click — no physics</td><td>Map clicks</td><td>★</td></tr>
+        <tr><td>2</td><td><strong>Quiz</strong></td><td>Press 1, 2 or 3 for the answer</td><td>—</td><td>★</td></tr>
+        <tr><td>3</td><td><strong>Collect on platforms</strong></td><td>Gravity + <code class="inline">colliderect</code> + remove from a list</td><td>Tangier</td><td>★</td></tr>
+        <tr><td>4</td><td><strong>Climb up</strong></td><td>Same as 3, platforms stacked upward</td><td>Tangier</td><td>★</td></tr>
+        <tr><td>5</td><td><strong>Dodge falling things</strong></td><td><code class="inline">y += speed</code>, back to the top at a random x</td><td>Damascus, Timbuktu</td><td>★</td></tr>
+        <tr><td>6</td><td><strong>Memory tiles</strong></td><td>Flip 2 tiles, compare their names</td><td>Fez</td><td>★★</td></tr>
+        <tr><td>7</td><td><strong>Timing gates</strong></td><td>Count frames: door open for 1 second, closed for 1</td><td>Cairo (close)</td><td>★★</td></tr>
+        <tr><td>8</td><td><strong>Order puzzle</strong></td><td>Add keys to a list, compare with the answer list</td><td>—</td><td>★★</td></tr>
+        <tr><td>9</td><td><strong>Guard patrol / sneak</strong></td><td>Guard walks and turns at the edges; touch = caught</td><td>—</td><td>★★</td></tr>
+        <tr><td>10</td><td><strong>Chase run</strong></td><td>The chaser moves toward the player every frame</td><td>—</td><td>★★</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Which mechanic fits which level? | أي فكرة تناسب أي مرحلة؟</h3>
+  <div class="table-wrap">
+    <table class="data-table compact">
+      <thead><tr><th>Level</th><th>Hero's trait</th><th>Good fits</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Rome</strong></td><td>Ahmed is reckless</td><td>Chase run (10) · Dodge falling pots (5) · Collect (3)</td></tr>
+        <tr><td><strong>Greece</strong></td><td>Osama is a thinker</td><td>Order puzzle (8) · Memory tiles (6) · Quiz (2) · Find the thief (1)</td></tr>
+        <tr><td><strong>China</strong></td><td>Mohamed is patient</td><td>Timing gates (7) · Climb the roofs (4) · Sneak (9)</td></tr>
+        <tr><td><strong>Hidden City</strong></td><td>A calm level before the end</td><td>Click to find (1) · Story quiz (2)</td></tr>
+        <tr><td><strong>Finale</strong></td><td>All three together</td><td>A short remix: each friend uses his own mechanic</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="instructor-note"><strong>🧑‍🏫 Instructor Note:</strong> The museum already uses a guard (9). If China also picks sneak, the game repeats itself — steer China toward timing gates or climbing.</div>
+</section>
+
+<!-- 7. OPEN QUESTIONS -->
+<div class="section-break"></div>
+<section id="questions" class="section">
+  <div class="section-label">Section 7</div>
+  <h2>Open Questions for the Team | أسئلة مفتوحة للفريق</h2>
+  <div class="arabic-block">هذه الأسئلة سيحسمها الطلاب في جلسات التصميم. ضع علامة ✓ عند الاتفاق على الإجابة.</div>
+
+  <h3>Story | القصة</h3>
+  <ul class="checklist">
+    <li><span class="check-box"></span> <strong>The fourth guardian:</strong> Nefret says Amun is the fourth guardian, but the ending treats the fourth guardian as still unknown. Which is true?</li>
+    <li><span class="check-box"></span> <strong>The voice inside the gate:</strong> Is it Amun, or someone else? What clue shows it?</li>
+    <li><span class="check-box"></span> <strong>Nefret's reason:</strong> Why does she want to open a gate that would free the person she fears?</li>
+    <li><span class="check-box"></span> <strong>The cast:</strong> Which supporting characters stay? (Marcus, Elena, Li, Nefret, Darius)</li>
+    <li><span class="check-box"></span> <strong>Time-travel rules:</strong> How do the gates work, and what happens if history changes?</li>
+  </ul>
+
+  <h3>Game | اللعبة</h3>
+  <ul class="checklist">
+    <li><span class="check-box"></span> Which friend do we play in the Museum, the Hidden City and the Finale?</li>
+    <li><span class="check-box"></span> Which mechanic does each level use? (Section 6)</li>
+    <li><span class="check-box"></span> What does the map screen look like?</li>
+    <li><span class="check-box"></span> Where do the story captions go — drawn by code, or inside the pictures?</li>
+    <li><span class="check-box"></span> Who builds which level?</li>
+    <li><span class="check-box"></span> What is the game's final name? ("Gate of Civilizations" is a working title.)</li>
+  </ul>
+
+  <h3>Research | البحث</h3>
+  <ul class="checklist">
+    <li><span class="check-box"></span> Which historical period for Rome, Greece and China? (Each student researches his own era.)</li>
+    <li><span class="check-box"></span> Which music and sound effects fit each era?</li>
+  </ul>
+
+  <div class="warning-note"><strong>⚠️ Fixed points:</strong> Whatever the team decides, keep these two — or change them on purpose and update the endings: <strong>(1)</strong> Amun exists and can be freed or stay trapped; <strong>(2)</strong> a character in each era gives a hint about the secret <em>before</em> the player reaches it.</div>
+</section>
+
+<!-- 8. CODE PATTERNS -->
+<div class="section-break"></div>
+<section id="code" class="section">
+  <div class="section-label">Section 8</div>
+  <h2>Code Patterns | أنماط الكود</h2>
+  <p>Every level is one file in <code class="inline">levels/</code> and uses the same patterns, so anyone can read anyone's level. The full cheat sheet is <code class="inline">KID-PATTERNS.md</code>.</p>
+  <div class="arabic-block">كل مرحلة ملف واحد، وكل الملفات تستخدم نفس الأنماط، حتى يستطيع كل طالب قراءة كود زميله.</div>
+
+  <h3>1. One <code class="inline">state</code> word</h3>
+  <div class="code-block"><span class="lang-label">Python</span><code>state = "story"   # story, play, caught, won
+
+def update(keyboard):
+    if state != "play":
+        return
+    # ... moving, jumping, collecting</code></div>
+
+  <h3>2. Story panels</h3>
+  <div class="code-block"><span class="lang-label">Python</span><code>PANELS = ["panels/rome_1", "panels/rome_2", "panels/rome_3"]
+panel_number = 0
+
+# in on_key_down():
+if state == "story" and key == keys.SPACE:
+    panel_number = panel_number + 1
+    if panel_number == len(PANELS):
+        state = "play"</code></div>
+
+  <h3>3. Caught → try again</h3>
+  <div class="code-block"><span class="lang-label">Python</span><code>if state == "caught" and key == keys.SPACE:
+    reset()
+    state = "play"   # skip the story this time</code></div>
+
+  <h3>4. The secret item</h3>
+  <div class="code-block"><span class="lang-label">Python</span><code># top of the file, NOT inside reset(): a restart must not lose it
+secret_found = False
+
+if not secret_found and player.colliderect(secret):
+    secret_found = True</code></div>
+
+  <h3>5. Winning</h3>
+  <div class="code-block"><span class="lang-label">Python</span><code>if state == "won" and key == keys.SPACE:
+    return "next"   # main.py knows which level comes next</code></div>
+
+  <h3>6. A guard that walks back and forth</h3>
+  <div class="code-block"><span class="lang-label">Python</span><code>guard.x = guard.x + guard_speed
+if guard.x > 900 or guard.x < 400:
+    guard_speed = -guard_speed   # turn around
+if player.colliderect(guard):
+    state = "caught"</code></div>
+
+  <div class="callout"><strong>Rules:</strong> plain variables, functions, loops and <code class="inline">if</code>s · numbers in CAPITAL constants at the top · jump and gravity code stays inside the <code class="inline"># ---- ENGINE</code> block · only edit your own level file.</div>
+</section>
+
+<!-- 9. SCHEDULE -->
+<div class="section-break"></div>
+<section id="schedule" class="section">
+  <div class="section-label">Section 9</div>
+  <h2>Schedule | الجدول الزمني</h2>
+  <p>One session a week until the end of January, then two a week in February.</p>
+  <div class="arabic-block">جلسة أسبوعيًا حتى نهاية يناير، ثم جلستان أسبوعيًا في فبراير. حتى منتصف ديسمبر نركز على تصميم اللعبة والرسوم، وبعدها نبدأ البرمجة.</div>
+
+  <div class="phase-card" style="border-top-color:var(--track-accent)">
+    <div class="phase-label">Phase 1 · 4 sessions · Nov 23 — Dec 14</div>
+    <div class="phase-title">Game Design & Art | تصميم اللعبة والرسوم</div>
+    <div class="phase-goal">Settle the story, the cast and each level's mechanic; research the eras; make the art.</div>
+  </div>
+  <div class="phase-card" style="border-top-color:var(--track-accent)">
+    <div class="phase-label">Phase 2 · 6 sessions · Dec 21 — Jan 25</div>
+    <div class="phase-title">Build the Levels | برمجة المراحل</div>
+    <div class="phase-goal">Each student builds his level from the template, with its secret item and story panels.</div>
+  </div>
+  <div class="phase-card" style="border-top-color:var(--track-accent)">
+    <div class="phase-label">Phase 3 · 8 sessions · February (2 per week)</div>
+    <div class="phase-title">Finale, Polish & Presentation | النهاية والتحسين والعرض</div>
+    <div class="phase-goal">Finish the shared levels and endings, test everything, then prepare the demo.</div>
+  </div>
+
+  <div class="table-wrap">
+    <table class="progress-table">
+      <thead><tr><th>#</th><th>Week of</th><th>Phase</th><th>Status</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Nov 23</td><td>1 — Design & Art</td><td>☐</td><td></td></tr>
+        <tr><td>2</td><td>Nov 30</td><td>1 — Design & Art</td><td>☐</td><td></td></tr>
+        <tr><td>3</td><td>Dec 7</td><td>1 — Design & Art</td><td>☐</td><td></td></tr>
+        <tr><td>4</td><td>Dec 14</td><td>1 — Design & Art</td><td>☐</td><td></td></tr>
+        <tr><td>5</td><td>Dec 21</td><td>2 — Build Levels</td><td>☐</td><td></td></tr>
+        <tr><td>6</td><td>Dec 28</td><td>2 — Build Levels</td><td>☐</td><td></td></tr>
+        <tr><td>7</td><td>Jan 4</td><td>2 — Build Levels</td><td>☐</td><td></td></tr>
+        <tr><td>8</td><td>Jan 11</td><td>2 — Build Levels</td><td>☐</td><td></td></tr>
+        <tr><td>9</td><td>Jan 18</td><td>2 — Build Levels</td><td>☐</td><td></td></tr>
+        <tr><td>10</td><td>Jan 25</td><td>2 — Build Levels</td><td>☐</td><td></td></tr>
+        <tr><td>11–12</td><td>Feb 1</td><td>3 — Finale & Polish</td><td>☐ ☐</td><td></td></tr>
+        <tr><td>13–14</td><td>Feb 8</td><td>3 — Finale & Polish</td><td>☐ ☐</td><td></td></tr>
+        <tr><td>15–16</td><td>Feb 15</td><td>3 — Finale & Polish</td><td>☐ ☐</td><td></td></tr>
+        <tr><td>17–18</td><td>Feb 22</td><td>3 — Finale & Polish</td><td>☐ ☐</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="instructor-note"><strong>🧑‍🏫 Instructor Note:</strong> Holidays and exams may cancel some weeks. If a week is lost in Phase 2, cut a level twist, not a level.</div>
+</section>
+
+<!-- 10. RISKS -->
+<div class="section-break"></div>
+<section id="risks" class="section">
+  <div class="section-label">Section 10</div>
+  <h2>Risks | المخاطر</h2>
+  <div class="warning-note"><strong>⚠️ The finale comes last and has the least time.</strong> Pick a simple finale mechanic early, in Phase 1.</div>
+  <div class="warning-note"><strong>⚠️ Art is made before the mechanics are final.</strong> Some sprites (guards, doors, tiles) may need to be redone.</div>
+  <div class="warning-note"><strong>⚠️ Three art styles.</strong> AI art from three students will not match unless everyone uses one shared style prompt.</div>
+  <div class="warning-note"><strong>⚠️ The story is still moving.</strong> If the team cuts Amun or the helper characters, the endings and the secret hints must change too.</div>
+  <div class="arabic-block">أكبر المخاطر: المرحلة الأخيرة تأتي في آخر وقت، والرسوم تُصنع قبل حسم آليات اللعب، والقصة ما زالت قابلة للتغيير.</div>
+</section>
+
+<footer class="doc-footer">
+  <strong>Techno Kids, Techno Future</strong> — Gate of Civilizations · Game Vision<br>
+  Afro-Asian Tech Forum · Game Development · 2027
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const links = document.querySelectorAll('.screen-nav a');
+  const sections = [];
+  links.forEach(link => {
+    const id = link.getAttribute('href');
+    if (id && id.startsWith('#')) {
+      const el = document.querySelector(id);
+      if (el) sections.push({ link, el });
+    }
+  });
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        links.forEach(l => l.classList.remove('active'));
+        const match = sections.find(s => s.el === entry.target);
+        if (match) match.link.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  sections.forEach(s => observer.observe(s.el));
+});
+</script>
+</body>
+</html>

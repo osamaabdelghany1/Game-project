@@ -1,0 +1,87 @@
+/* ============================================================
+   PRECISION ENGINE — TOKENS  v3.1
+   Source of truth for palette, fonts, shape and per-track accent.
+   Imported first by shared/theme.css (components + print live there),
+   and linked directly by the slide decks together with their own
+   deck.css; competitions/html/shared.css imports it too.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Tajawal:wght@400;500;700&display=swap');
+
+/* ───────────────────────── 1. TOKENS ───────────────────────── */
+
+:root {
+  /* Core palette — identical across all module plans */
+  --primary: #000000;
+  --primary-container: #131b2e;
+  --secondary: #006a61;
+  --secondary-fixed: #89f5e7;
+  --tertiary: #7671ff;
+  --surface: #f8f9ff;
+  --surface-container: #e5eeff;
+  --surface-container-low: #eff4ff;
+  --surface-container-lowest: #ffffff;
+  --on-background: #0b1c30;
+  --on-surface: #0b1c30;
+  --on-surface-muted: #5A6070;
+  --error: #D32F2F;
+
+  /* Extended tokens already used by competitions/html/shared.css;
+     adopted now so adopters render correctly on first link. */
+  --tertiary-light: #a5a1ff;
+  --on-surface-variant: #7a8090;
+  --error-container: #FFF5F5;
+  --secondary-container: #e0f5f1;
+  --on-secondary-container: #004d46;
+
+  /* Fonts — Space Grotesk / Inter / JetBrains Mono as loaded by every
+     module plan; --font-arabic now Tajawal (see slides' native .ar rule). */
+  --font-heading: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+  --font-arabic: 'Tajawal', 'Segoe UI', Tahoma, Arial, sans-serif;
+
+  /* Shape tokens shared by all module plans */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow: 0 4px 24px rgba(11, 28, 48, 0.06);
+
+  /* Default track accent — brand teal. Pages that set data-track on
+     <body> (or any wrapper) override it with their own track colour. */
+  --track-accent: #006a61;
+  --track-accent-light: #89f5e7;
+}
+
+/* ───────────────── 2. PER-TRACK ACCENTS ─────────────────
+   data-track sits on the page's .container (module plans) or on any
+   wrapper (slides adopt later). --track-accent-light matches the
+   lighter tier used by competitions/html/shared.css. */
+
+[data-track="html"] {
+  --track-accent: #c62828;
+  --track-accent-light: #e57373;
+}
+[data-track="css"] {
+  --track-accent: #1565c0;
+  --track-accent-light: #64b5f6;
+}
+[data-track="javascript"] {
+  --track-accent: #f9a825;
+  --track-accent-light: #ffd54f;
+}
+[data-track="python"] {
+  --track-accent: #2e7d32;
+  --track-accent-light: #81c784;
+}
+[data-track="problem_solving"] {
+  --track-accent: #e65100;
+  --track-accent-light: #ff8a65;
+}
+[data-track="advanced"],
+[data-track="advanced_js"],
+[data-track="database"],
+[data-track="frontend"] {
+  --track-accent: #6a1b9a;
+  --track-accent-light: #ce93d8;
+}
