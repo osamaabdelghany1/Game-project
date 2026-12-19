@@ -1,8 +1,8 @@
 # Persia image prompts | فارس: أوامر توليد الصور
 
-## 1. Background — `images/backgrounds/persia_lvl1.png`
+## 1. Background — `images/phase_2/backgrounds/persia_lvl1.png`
 
-Used by `levels/level_1.py`. The game window is 1280 x 720, so resize the generated 1920 x 1080 picture to 1280 x 720 before saving it.
+An early Persia background; `levels/level_persia.py` now uses the kids' `phase_2_background_1` instead. The game window is 1280 x 720, so resize the generated 1920 x 1080 picture to 1280 x 720 before saving it.
 
 ```
 Create a highly detailed 2D pixel art game background depicting the Persian Empire at the height of its power during the Achaemenid period (around the reign of Darius I or Xerxes I).

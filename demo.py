@@ -15,8 +15,9 @@ TITLE = "Pygame Zero demo"
 
 
 
+
 # 2. An Actor is a picture that can move. Its picture is in images/.
-player = Actor("characters/character", (400, 300))
+player = Actor("phase_1/characters/adam", (400, 300))
 score = 0
 
 

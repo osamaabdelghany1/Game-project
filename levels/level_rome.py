@@ -1,14 +1,14 @@
-# Level rome: walk with LEFT/RIGHT, jump with SPACE. (starter copy of level_1)
+# Level rome: walk with LEFT/RIGHT, jump with SPACE.
 from pgzero.actor import Actor
 
 SPEED = 5
-FLOOR = 600
+FLOOR = 600   # where the feet touch the ground in this picture
 
-player = Actor("characters/character", (200, FLOOR))
+player = Actor("phase_4/characters/adam_clothe1", (200, FLOOR))
 
 
 def draw(screen):
-    screen.blit("backgrounds/persia_lvl1", (0, 0))
+    screen.blit("phase_4/backgrounds/phase_4_background_3", (0, 0))
     player.draw()
 
 
