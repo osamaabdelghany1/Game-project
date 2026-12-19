@@ -4,7 +4,31 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## State of the project
 
-A Pygame Zero game built by 3 students aged ≤14, with AI only explaining and fixing. The code is not written yet: the skeleton is issue #1 in `ISSUES.md`. It is copied from `/home/ibrahim/Desktop/GD/ibn-battota-game` (read that repo's `CLAUDE.md` for the screen-router architecture). When code lands, add the run/test commands here.
+A Pygame Zero game built by 3 students aged ≤14, with AI only explaining and fixing. The code is not written yet: the skeleton is issue #1 in `ISSUES.md`. It is copied from `/home/ibrahim/Desktop/GD/ibn-battota-game` (read that repo's `CLAUDE.md` for the screen-router architecture). For now the game is a demo: `main.py` switches between `game_map.py` (a START button) and `levels/level_1.py` (the character walks with the arrow keys). Each screen file has `draw(screen)`; levels also have `update(keyboard)`.
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # pgzero 1.2.1, same as the template
+.venv/bin/python main.py
+```
+
+`main.py` ends with `pgzrun.go()` (as in the template), so the VS Code play button runs it once `.venv` is the selected interpreter.
+
+Layout:
+
+```text
+main.py                 screen switcher (teacher only)
+game_map.py             map screen + START button
+demo.py                 one-file Pygame Zero tour for teaching (800x600)
+levels/level_*.py       one file per level
+images/backgrounds/     full-screen pictures (1280x720, the window size)
+images/characters/      player and other sprites
+images/ui/              buttons
+docs/prompts/<era>.md   the AI prompt behind every picture, one file per era
+docs/story/             the Arabic story source
+docs/*.html, *.pdf      game vision and team handout (hand-written, own CSS)
+```
+
+Picture names are lowercase with no spaces. Code refers to them without `images/` or `.png`, e.g. `"backgrounds/persia_lvl1"`. When a picture is generated, save its prompt in `docs/prompts/`.
 
 Schedule: one session a week until the end of Feb 2027, two a week in Feb. Until mid-Dec the sessions cover game design and art, then coding.
 
@@ -19,7 +43,7 @@ Schedule: one session a week until the end of Feb 2027, two a week in Feb. Until
 - Docs (`docs/`) use no emoji for characters, levels or student roles: use initials, level numbers or drawn shapes.
 - Left to the students: the other level mechanics (menu in the grilling notes), the plot holes listed in the design doc, the cast, the historical eras, sound, and where captions go.
 
-The story source is `بوابة_الحضارات_الجزء_الأول.md` (Arabic). Keep its style when editing it: tables, and checkboxes for open questions. Tick a question only when it is decided, and update every section it affects.
+The story source is `docs/story/بوابة_الحضارات_الجزء_الأول.md` (Arabic). Keep its style when editing it: tables, and checkboxes for open questions. Tick a question only when it is decided, and update every section it affects.
 
 ## Kid-simple code rules
 
