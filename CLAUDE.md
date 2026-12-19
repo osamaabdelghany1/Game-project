@@ -23,11 +23,13 @@ game_map.py             map screen + START button
 demo.py                 one-file Pygame Zero tour for teaching (800x600)
 levels/level_*.py       one file per level: museum, persia, greece, rome, city, finale (main.py opens museum only for now)
 sounds/, music/         empty for now (.gitkeep)
-images/ui/              map, buttons
-images/phase_N/         the kids' pictures per phase: 1 museum, 2 persia, 3 greece, 4 rome
-  backgrounds/          1280x720, the window size
-  characters/           transparent PNGs, 100px tall
+images/ui/              map, start_button
+images/heroes/          Adam, Seif, Youssef in modern clothes (walk_1, walk_2), shared by all levels
+images/<era>/           museum, persia, greece, rome, each with:
+  backgrounds/          <era>_<what>, exactly 1280x720 (the window size)
+  characters/           <who>_<outfit>_walk_<n>, transparent PNGs, 100px tall
   items/                collectibles and puzzle pieces
+tests/check_images.py   run before every push: names, 1280x720, transparency, every name in the code exists
 docs/prompts/<era>.md   the AI prompt behind every picture, one file per era
 docs/story/             the Arabic story source
 docs/ISSUES.md          work items
@@ -35,7 +37,7 @@ docs/KID-PATTERNS.md    the students' code cheat sheet
 docs/handouts/          game vision and team handout: hand-written .html + .pdf, their CSS and logos
 ```
 
-Picture names are lowercase with no spaces. Code refers to them without `images/` or `.png`, e.g. `"phase_2/backgrounds/phase_2_background_1"`. Characters must be transparent PNGs: a JPEG keeps its white or black box. When a picture is generated, save its prompt in `docs/prompts/`.
+Picture names are lowercase_with_underscores, no spaces, no phase number. Code refers to them without `images/` or `.png`, e.g. `"persia/backgrounds/persia_market"`. Characters must be transparent PNGs: a JPEG keeps its white or black box. When a picture is generated, save its prompt in `docs/prompts/`.
 
 Schedule: one session a week until the end of Feb 2027, two a week in Feb. Until mid-Dec the sessions cover game design and art, then coding.
 

@@ -4,11 +4,11 @@ from pgzero.actor import Actor
 SPEED = 5
 FLOOR = 600   # where the feet touch the ground in this picture
 
-player = Actor("phase_1/characters/adam", (200, FLOOR))
+player = Actor("heroes/adam_walk_1", (200, FLOOR))
 
 
 def draw(screen):
-    screen.blit("phase_1/backgrounds/phase_1_background_2", (0, 0))
+    screen.blit("museum/backgrounds/museum_hall_statue", (0, 0))
     player.draw()
 
 

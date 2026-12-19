@@ -23,7 +23,7 @@ Why: one word can't contradict itself. You can't be "won" and "caught" at the sa
 Full-screen pictures, one after another. SPACE shows the next one.
 
 ```python
-PANELS = ["phase_4/panels/rome_1", "phase_4/panels/rome_2", "phase_4/panels/rome_3"]
+PANELS = ["rome/panels/rome_1", "rome/panels/rome_2", "rome/panels/rome_3"]
 panel_number = 0
 
 # in draw():
@@ -44,8 +44,8 @@ coins = []
 
 def reset():
     coins.clear()
-    coins.append(Actor("phase_4/items/coin", (300, 500)))
-    coins.append(Actor("phase_4/items/coin", (600, 400)))
+    coins.append(Actor("rome/items/coin", (300, 500)))
+    coins.append(Actor("rome/items/coin", (600, 400)))
 
 # in update():
 for coin in coins:
@@ -86,7 +86,7 @@ Every era level hides one secret. Find all 3 secrets to get the good ending.
 ```python
 # top of the file, NOT inside reset(): a restart must not lose it
 secret_found = False
-secret = Actor("phase_4/items/secret_coin", (1150, 200))
+secret = Actor("rome/items/secret_coin", (1150, 200))
 
 # in draw():
 if not secret_found:
